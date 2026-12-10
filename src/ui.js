@@ -57,7 +57,8 @@ const realmArt = R => ART[`realm-${R.key}`];
 
 function applyTableArt() {
   if (ART.backdrop) {
-    document.querySelector('.sky').style.setProperty('--backdrop', `url("${ART.backdrop}")`);
+    // a full address: a relative url() in a custom property resolves against src/styles.css, not the page
+    document.querySelector('.sky').style.setProperty('--backdrop', `url("${new URL(ART.backdrop, document.baseURI).href}")`);
     document.body.classList.add('has-backdrop');
   }
   if (!ART.table) return;

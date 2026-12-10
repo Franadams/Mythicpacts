@@ -2,9 +2,11 @@
 
 A two-player card game of risk and reward, inspired by Reiner Knizia's *Lost Cities* and re-themed around five mythical realms: Fairies, Sirens, Dryads, Angels and Nymphs. You play against the computer. An Odds panel shows the probability and expected-value reasoning behind every move.
 
+**[Play it in your browser →](https://franadams.github.io/Mythicpacts/)** Nothing to install or sign in to.
+
 ## Play it
 
-Double-click `index.html`. It opens in your web browser. Nothing needs to be installed.
+On your own computer, double-click `index.html`. It opens in your web browser. Nothing needs to be installed.
 
 - **Play or discard:** drag a card from your hand onto your line for its realm, or onto that realm's discard pile. The places it can go glow while you drag. You can also tap the card, then tap where it goes.
 - **Draw:** tap the deck or the top card of a discard pile. A card from the deck turns over in 3D, zooms in with a glow, then slides into your hand.
